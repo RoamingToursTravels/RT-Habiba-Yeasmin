@@ -4,7 +4,7 @@
 
 A modern, responsive digital business card built with HTML5, CSS3, and JavaScript. Features dark mode toggle, smooth animations, contact saving functionality, and social media integration.
 
-**Author:** M S Kamran  
+**Author:** Saify Abid Bhuiyan 
 **Organization:** Roaming BD  
 **Version:** 2.0.0  
 **Last Updated:** December 19, 2024
