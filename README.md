@@ -184,12 +184,7 @@ const ECARD_CONFIG = {
 6. **Test** in browser
 7. **Deploy** to your web server
 
-## 📞 Support
 
-For questions or support, contact:
-- **Email:** mskamranroamingbd@gmail.com
-- **LinkedIn:** [M S Kamran](https://www.linkedin.com/in/mskamran23/)
-- **GitHub:** [MS-Kamran](https://github.com/MS-Kamran)
 
 ## 📄 License
 
@@ -197,4 +192,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Made with ❤️ by M S Kamran | Roaming BD**
+**Made with ❤️ by Saify Abid Bhuiyan | Roaming BD**
